@@ -103,6 +103,29 @@ main {
   grid-area: main;
 }
 
+main h2 {
+  text-align: center;
+}
+
+div.projects-container {
+  display: grid;
+  gap: 2rem;
+}
+
+div.card {
+  display: flex;
+  flex-direction: column;
+}
+
+div.project-name {
+  display: flex;
+  justify-content: space-between;
+}
+
+div.project-name h3 {
+  /* align-self: flex-start; */
+}
+
 footer {
   grid-area: footer;
 }
