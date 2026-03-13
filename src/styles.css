@@ -128,4 +128,15 @@ div.project-name h3 {
 
 footer {
   grid-area: footer;
+  background-color: var(--main-blue-background-color);
+  color: var(--main-white-text-color);
+}
+
+address {
+  font-style: normal;
+}
+
+a {
+  color: var(--main-white-text-color);
+  text-decoration: none;
 }
