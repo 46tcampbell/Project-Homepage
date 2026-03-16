@@ -83,10 +83,11 @@ h6 {
 
 :root {
   --main-white-text-color: white;
-  --main-blue-background-color: rgb(4, 109, 207);
+  --main-blue-background-color: #046dcf;
   --main-light-black-text-color: rgba(19, 17, 17, 0.829);
   --main-box-shadow: 3px 3px 10px 5px rgba(0, 0, 0, 0.16);
   --main-large-font-size: clamp(1rem, 2rem + 3vw, 4rem);
+  --main-medium-font-size: clamp(1.5rem, 1.5rem + 1vw, 2.5rem);
   --main-small-font-svg-size: clamp(0.5rem, 0.8rem + 1vw, 2rem);
   --main-small-margin: clamp(0.5rem, 0.5rem + 1vw, 1rem);
   --main-large-margin: clamp(1rem, 1rem + 1vw, 2rem);
@@ -146,6 +147,7 @@ h2 {
   font-size: var(--main-large-font-size);
   font-weight: normal;
   margin-bottom: 0.5rem;
+  text-align: center;
 }
 
 div.image-container {
@@ -176,6 +178,8 @@ div.about-me-container {
 div.social-container {
   display: flex;
   gap: 1rem;
+  align-items: center;
+  justify-content: center;
 }
 
 div.about-me-container div.social-container {
@@ -185,10 +189,6 @@ div.about-me-container div.social-container {
 main {
   grid-area: main;
   margin-bottom: 6rem;
-}
-
-main h2 {
-  text-align: center;
 }
 
 div.projects-container {
@@ -272,13 +272,47 @@ footer {
   /* min-width: 100%; */
 }
 
+footer p {
+  color: var(--main-white-text-color);
+  font-size: var(--main-medium-font-size);
+  line-height: 1.2;
+  margin-bottom: var(--main-large-margin);
+  font-weight: normal;
+}
+
+footer div.social-container {
+  margin: var(--main-large-margin);
+  gap: var(--main-extra-large-margin);
+}
+
+footer div.social-container svg {
+  min-height: var(--main-large-font-size);
+  min-width: var(--main-large-font-size);
+  filter: grayscale(100%);
+}
+
+div.contact-details {
+  margin: var(--main-small-margin);
+}
+
 address {
   font-style: normal;
+  font-size: var(--main-small-font-svg-size);
 }
 
 a {
   color: var(--main-white-text-color);
   text-decoration: none;
+}
+
+a[href="mailto:tom.campbell.101@gmail.com"] {
+  padding-left: 0.5rem;
+}
+
+footer div.image-container,
+footer div.image-container img {
+  position: static;
+  margin: 6rem 0 0 0;
 }
 
 p {
@@ -303,5 +337,5 @@ p {
 svg {
   min-height: var(--main-small-font-svg-size);
   min-width: var(--main-small-font-svg-size);
-  filter: grayscale(100%);
+  /* filter: grayscale(100%); */
 }
