@@ -84,11 +84,12 @@ h6 {
 :root {
   --main-white-text-color: white;
   --main-blue-background-color: #046dcf;
-  --main-light-black-text-color: rgba(19, 17, 17, 0.829);
+  --main-light-black-text-color: rgba(37, 35, 35, 0.822);
   --main-box-shadow: 3px 3px 10px 5px rgba(0, 0, 0, 0.16);
+  --main-extra-large-font-size: clamp(2.5rem, 18.5vw, 6rem);
   --main-large-font-size: clamp(1rem, 2rem + 3vw, 4rem);
   --main-medium-font-size: clamp(1.5rem, 1.5rem + 1vw, 2.5rem);
-  --main-small-font-svg-size: clamp(0.5rem, 0.8rem + 1vw, 2rem);
+  --main-small-font-svg-size: clamp(1rem, 0.5rem + 3.5vw, 2rem);
   --main-small-margin: clamp(0.5rem, 0.5rem + 1vw, 1rem);
   --main-large-margin: clamp(1rem, 1rem + 1vw, 2rem);
   --main-extra-large-margin: clamp(2rem, 2rem + 1vw, 4rem);
@@ -128,19 +129,19 @@ header {
   grid-area: header;
   /* background-color: var(--main-blue-background-color); */
   background: linear-gradient(
-    145deg,
+    155deg,
     var(--main-blue-background-color) 0%,
-    var(--main-blue-background-color) 49.9%,
-    var(--main-white-text-color) 50.1%,
+    var(--main-blue-background-color) 42.9%,
+    var(--main-white-text-color) 43.1%,
     var(--main-white-text-color) 100%
   );
   /* min-width: 100%; */
 }
 
-h1 {
-  font-size: var(--main-large-font-size);
-  /* font-size: 4rem; */
-  text-shadow: 0px 4px 5px rgba(138, 130, 130, 0.5);
+h1 span.main-name {
+  display: block;
+  font-size: var(--main-extra-large-font-size);
+  text-shadow: 0px 4px 5px rgba(53, 51, 51, 0.5);
 }
 
 h2 {
@@ -165,7 +166,8 @@ div.image-container img {
 div.overlay-text {
   position: absolute;
   bottom: 0.5rem;
-  left: 1rem;
+  left: 0.5rem;
+  width: 100%;
 }
 
 div.about-me-container {
@@ -184,6 +186,11 @@ div.social-container {
 
 div.about-me-container div.social-container {
   padding: 0.75rem 0;
+}
+
+div.about-me-container div.social-container svg {
+  height: auto;
+  min-width: var(--main-large-font-size);
 }
 
 main {
@@ -335,7 +342,7 @@ p {
 }
 
 svg {
-  min-height: var(--main-small-font-svg-size);
+  height: auto;
   min-width: var(--main-small-font-svg-size);
   /* filter: grayscale(100%); */
 }
