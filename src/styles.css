@@ -167,7 +167,7 @@ div.overlay-text {
   position: absolute;
   bottom: 0.5rem;
   left: 0.5rem;
-  width: 100%;
+  /* min-width: 100%; */
 }
 
 div.about-me-container {
@@ -345,4 +345,57 @@ svg {
   height: auto;
   min-width: var(--main-small-font-svg-size);
   /* filter: grayscale(100%); */
+}
+
+@media (min-width: 600px) {
+  div.image-container {
+    float: left;
+    bottom: 6rem;
+    right: 4rem;
+    max-width: 40vw;
+    margin: 1rem -3rem -6rem 1rem;
+    /* position: relative; */
+    /* display: none; */
+  }
+
+  div.overlay-text {
+    top: 1%;
+    left: 90%;
+    min-width: 200%;
+  }
+
+  h1 span.main-name {
+    display: inline;
+    font-size: 2rem;
+  }
+
+  div.about-me-container {
+    background-color: var(--main-white-text-color);
+    box-shadow: var(--main-box-shadow);
+    display: flow-root;
+    margin: 6rem 3rem 3rem;
+    padding: 1rem;
+  }
+
+  div.about-me-container div.social-container {
+    justify-content: flex-end;
+  }
+
+  h2 {
+    font-size: var(--main-medium-font-size);
+    margin-top: 2rem;
+    /* font-weight: normal;
+    margin-bottom: 0.5rem;
+    text-align: center; */
+  }
+
+  div.about-me-container p {
+    font-size: 1rem;
+    min-width: 100%;
+  }
+
+  div.about-me-container div.social-container svg {
+    height: auto;
+    min-width: var(--main-small-font-svg-size);
+  }
 }
