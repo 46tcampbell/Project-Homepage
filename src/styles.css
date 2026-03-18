@@ -142,6 +142,7 @@ h1 span.main-name {
   display: block;
   font-size: var(--main-extra-large-font-size);
   text-shadow: 0px 4px 5px rgba(53, 51, 51, 0.5);
+  font-weight: normal;
 }
 
 h2 {
@@ -195,13 +196,14 @@ div.about-me-container div.social-container svg {
 
 main {
   grid-area: main;
-  margin-bottom: 6rem;
+  margin: var(--main-small-margin) var(--main-small-margin) 6rem;
 }
 
 div.projects-container {
   display: grid;
+  grid-template-columns: 80vw;
+  justify-content: center;
   gap: 5rem;
-  margin: var(--main-small-margin);
 }
 
 div.card {
@@ -293,7 +295,7 @@ footer div.social-container {
 }
 
 footer div.social-container svg {
-  min-height: var(--main-large-font-size);
+  height: auto;
   min-width: var(--main-large-font-size);
   filter: grayscale(100%);
 }
@@ -314,6 +316,11 @@ a {
 
 a[href="mailto:tom.campbell.101@gmail.com"] {
   padding-left: 0.5rem;
+}
+
+div.phone,
+div.email {
+  display: none;
 }
 
 footer div.image-container,
@@ -348,6 +355,10 @@ svg {
 }
 
 @media (min-width: 600px) {
+  body {
+    gap: 0;
+  }
+
   div.image-container {
     float: left;
     bottom: 6rem;
@@ -380,9 +391,10 @@ svg {
   div.about-me-container div.social-container {
     justify-content: flex-end;
   }
-
   h2 {
     font-size: var(--main-medium-font-size);
+  }
+  div.about-me-container h2 {
     margin-top: 2rem;
     /* font-weight: normal;
     margin-bottom: 0.5rem;
@@ -397,5 +409,103 @@ svg {
   div.about-me-container div.social-container svg {
     height: auto;
     min-width: var(--main-small-font-svg-size);
+  }
+
+  main {
+    margin: 0 3rem 12rem;
+  }
+
+  main h2 {
+    text-align: left;
+  }
+
+  div.projects-container {
+    /* display: grid; */
+    grid-template-columns: 1fr 1fr;
+    /* justify-content: center; */
+    column-gap: 2rem;
+    row-gap: 3rem;
+  }
+
+  div.project-screenshot p {
+    font-size: var(--main-medium-font-size);
+    /* max-inline-size: 12ch; */
+    /* color: var(--main-white-text-color); */
+    /* font-family: inherit; */
+  }
+
+  div.project-details p {
+    font-size: 1rem;
+  }
+
+  div.project-name h3 {
+    font-size: 1.2rem;
+    font-weight: normal;
+  }
+
+  div.project-name {
+    padding-left: 0;
+  }
+  div.project-name svg {
+    min-width: 1.2rem;
+    height: auto;
+  }
+
+  div.footer-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 2rem 2rem 3rem;
+    gap: 1rem;
+  }
+
+  footer p,
+  footer address {
+    font-size: 1rem;
+  }
+
+  footer h2 {
+    text-align: left;
+  }
+
+  footer div.contact-details {
+    margin: 0;
+  }
+
+  footer div.social-container {
+    gap: 1rem;
+    justify-content: flex-start;
+    margin-left: 0;
+  }
+
+  footer div.social-container svg {
+    height: auto;
+    min-width: var(--main-small-font-svg-size);
+  }
+
+  footer div.image-container {
+    position: static;
+    margin: 0;
+  }
+
+  footer div.image-container img {
+    /* object-fit: cover; */
+    margin: 0;
+    height: 100%;
+  }
+
+  div.phone,
+  div.email {
+    display: block;
+  }
+
+  footer div.phone-contact,
+  footer div.email-contact {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  a[href="mailto:tom.campbell.101@gmail.com"] {
+    padding-left: 0;
   }
 }
