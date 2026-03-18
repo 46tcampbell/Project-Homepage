@@ -361,7 +361,7 @@ svg {
 
   div.image-container {
     float: left;
-    bottom: 6rem;
+    bottom: 7rem;
     right: 4rem;
     max-width: 40vw;
     margin: 1rem -3rem -6rem 1rem;
@@ -377,14 +377,16 @@ svg {
 
   h1 span.main-name {
     display: inline;
-    font-size: 2rem;
+    font-size: clamp(2rem, 5vw, 2.9rem);
+    /* font-size: 2rem; - this is max at 600px */
+    /* font-size: 2.9rem; - this is the max at 1200px */
   }
 
   div.about-me-container {
     background-color: var(--main-white-text-color);
     box-shadow: var(--main-box-shadow);
     display: flow-root;
-    margin: 6rem 3rem 3rem;
+    margin: 7rem 3rem 3rem;
     padding: 1rem;
   }
 
@@ -392,7 +394,9 @@ svg {
     justify-content: flex-end;
   }
   h2 {
-    font-size: var(--main-medium-font-size);
+    font-size: clamp(2rem, 5vw, 3rem);
+    /* font-size: 2rem - for 600px size */
+    /* font-size: 3rem - for 1200px size */
   }
   div.about-me-container h2 {
     margin-top: 2rem;
@@ -402,7 +406,8 @@ svg {
   }
 
   div.about-me-container p {
-    font-size: 1rem;
+    font-size: clamp(1rem, 3vw, 1.6rem);
+    /* font-size: 1.6rem; - this is the max at 1200px */
     min-width: 100%;
   }
 
@@ -419,11 +424,15 @@ svg {
     text-align: left;
   }
 
+  div.card {
+    max-width: 400px;
+  }
+
   div.projects-container {
     /* display: grid; */
     grid-template-columns: 1fr 1fr;
     /* justify-content: center; */
-    column-gap: 2rem;
+    column-gap: 1.5rem;
     row-gap: 3rem;
   }
 
@@ -434,18 +443,27 @@ svg {
     /* font-family: inherit; */
   }
 
+  div.project-details {
+    margin: 1rem;
+  }
+
   div.project-details p {
     font-size: 1rem;
   }
 
   div.project-name h3 {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
     font-weight: normal;
   }
 
   div.project-name {
     padding-left: 0;
   }
+
+  div.project-name div.social-container {
+    gap: 0.25rem;
+  }
+
   div.project-name svg {
     min-width: 1.2rem;
     height: auto;
@@ -460,7 +478,8 @@ svg {
 
   footer p,
   footer address {
-    font-size: 1rem;
+    font-size: clamp(16px, 2vw, 3rem);
+    max-inline-size: 30ch;
   }
 
   footer h2 {
